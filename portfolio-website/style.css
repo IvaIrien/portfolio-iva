@@ -1,0 +1,407 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+/* =========================
+   COLOURS AND VARIABLES
+========================= */
+
+:root {
+    --ink: #243b30;
+    --muted: #6a776e;
+    --cream: #f9f7f1;
+    --sage: #e7eee4;
+    --line: #dfe5dc;
+    --gold: #b79a62;
+}
+
+/* =========================
+   GENERAL STYLES
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2;
+}
+
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
+
+.site-header {
+    max-width: 1180px;
+    margin: auto;
+    padding: 27px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.brand span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #7b956f;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 105px 32px 125px;
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #7a9178;
+}
+
+h1 {
+    font-size: clamp(42px, 6vw, 78px);
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+h1 em {
+    color: #819b7b;
+    font-weight: 500;
+}
+
+.hero-description {
+    max-width: 510px;
+    margin: 0 auto 34px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button {
+    display: inline-flex;
+    gap: 20px;
+    align-items: center;
+    padding: 14px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform 0.2s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+.primary {
+    background: var(--ink);
+    color: white;
+}
+
+/* =========================
+   SECTION LAYOUT
+========================= */
+
+.section-wrap {
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 32px;
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects {
+    padding-bottom: 110px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.section-heading h2,
+.about h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin: 10px 0;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+}
+
+/* Project Grid */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* Project Cards */
+
+.project-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(36, 59, 48, 0.04);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 38px rgba(36, 59, 48, 0.1);
+}
+
+/* Project Screenshots */
+
+.project-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+/* Original Project Illustrations */
+
+.project-art {
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.art-inspired {
+    background:
+        radial-gradient(
+            circle at 30% 25%,
+            #f2d9ba 0 13%,
+            transparent 14%
+        ),
+        radial-gradient(
+            circle at 65% 75%,
+            #b5c9af 0 18%,
+            transparent 19%
+        ),
+        linear-gradient(
+            130deg,
+            #e8eadc,
+            #d9e7d5 55%,
+            #f4e6d2
+        );
+}
+
+.elektro-eva {
+    background: linear-gradient(
+        135deg,
+        #e4e9e9,
+        #b7c9c7
+    );
+}
+
+.art-icon {
+    font-family: Georgia, serif;
+    font-size: 90px;
+    line-height: 1;
+    color: rgba(36, 59, 48, 0.6);
+}
+
+.art-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: #536d5e;
+}
+
+/* Project Content */
+
+.project-content {
+    padding: 30px;
+}
+
+.project-number {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #819b7b;
+    margin: 0 0 10px;
+}
+
+.project-content h3 {
+    font-size: 27px;
+    margin: 0 0 12px;
+}
+
+.project-content > p:not(.project-number) {
+    font-size: 14px;
+    color: var(--muted);
+    min-height: 70px;
+}
+
+/* Project Tags */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 22px 0 26px;
+}
+
+.tags span {
+    font-size: 11px;
+    background: var(--sage);
+    border-radius: 20px;
+    padding: 5px 11px;
+    color: #536d5e;
+}
+
+/* Project Links */
+
+.project-link {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    font-weight: 700;
+    font-size: 14px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 4px;
+}
+
+.project-link:hover {
+    color: #7b956f;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    background: var(--sage);
+    max-width: none;
+    text-align: center;
+    padding: 80px 24px;
+}
+
+.about > p:last-child {
+    max-width: 620px;
+    margin: 20px auto 0;
+    color: #596f60;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet */
+
+@media (max-width: 760px) {
+
+    .hero {
+        padding: 75px 24px 90px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects {
+        padding-bottom: 75px;
+    }
+
+    .project-content > p:not(.project-number) {
+        min-height: 0;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 420px) {
+
+    .site-header {
+        padding: 22px 18px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .section-wrap {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .project-art {
+        height: 190px;
+    }
+
+    .project-content {
+        padding: 23px;
+    }
+
+    h1 {
+        letter-spacing: -1px;
+    }
+}
